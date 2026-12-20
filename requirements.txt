@@ -1,0 +1,8 @@
+# Dependências reais dos imports do projeto (app.py, data_processing.py,
+# visualizations.py, analytics.py)
+dash
+dash-bootstrap-components
+pandas
+plotly
+scikit-learn
+openpyxl
