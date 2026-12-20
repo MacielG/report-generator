@@ -12,7 +12,7 @@ def load_data(encoded_content, content_type):
 
 def preprocess_data(df):
     df.dropna(how='all', axis=1, inplace=True)  # Remove all empty columns
-    df.fillna(method='ffill', inplace=True)     # Forward fill to handle missing values
+    df.ffill(inplace=True)     # Forward fill to handle missing values
 
     # Convert columns to categorical or numeric as appropriate
     categorical_cols = ['Sexe?', 'Situation familiale?', 'âge ?', 'Quel est votre profession ?', 'Quel est votre niveau d\'éducation ?', 'Quelle est votre ville de résidence ?']
